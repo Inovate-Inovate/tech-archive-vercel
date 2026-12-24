@@ -1,0 +1,385 @@
+.overview {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.pageHeader {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.eyebrow {
+  margin: 0 0 6px;
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.pageHeader h1 {
+  margin: 0;
+  font-size: 38px;
+  line-height: 1.15;
+  letter-spacing: -1px;
+}
+
+.subtitle {
+  margin-top: 8px;
+  color: var(--text-secondary);
+  font-size: var(--text-body5);
+  line-height: 1.5;
+}
+
+.refreshButton,
+.retryButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 9px 14px;
+  border-radius: 7px;
+  border: 1px solid var(--border-containers);
+  background-color: var(--bg-white);
+  color: var(--text-primary);
+  font-family: var(--font-primary);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.refreshButton:hover:not(:disabled),
+.retryButton:hover {
+  background-color: var(--bg-offWhite);
+}
+
+.refreshButton:disabled {
+  opacity: 0.65;
+  cursor: default;
+}
+
+.refreshButton :global(.material-symbols-outlined) {
+  font-size: 19px;
+}
+
+.spinning {
+  animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.statCard {
+  padding: 22px 22px 20px;
+  box-sizing: border-box;
+  border: 1px solid var(--border-containers);
+  border-radius: 12px;
+  background-color: var(--bg-offWhite);
+  display: flex;
+  flex-direction: column;
+  min-height: 164px;
+}
+
+.statTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.statLabel {
+  color: var(--text-secondary);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.statIcon {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9px;
+  border: 1px solid var(--border-containers);
+  background-color: var(--bg-white);
+  color: var(--text-primary);
+}
+
+.statIcon :global(.material-symbols-outlined) {
+  font-size: 20px;
+}
+
+.statValue {
+  margin: 12px 0 14px;
+  color: var(--text-primary);
+  font-size: 46px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -1.5px;
+}
+
+.statFooter {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.deletedLink {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.deletedLink:hover {
+  opacity: 0.8;
+}
+
+.panel {
+  border: 1px solid var(--border-containers);
+  border-radius: 12px;
+  background-color: var(--bg-white);
+  overflow: hidden;
+}
+
+.panelHeader {
+  padding: 22px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 1px solid var(--border-containers);
+}
+
+.panelHeader h2 {
+  margin: 0;
+  font-size: 21px;
+  letter-spacing: -0.2px;
+}
+
+.panelHeader p {
+  margin-top: 5px;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.manageLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--text-primary);
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.manageLink :global(.material-symbols-outlined) {
+  font-size: 18px;
+  transition: transform 0.15s ease;
+}
+
+.manageLink:hover :global(.material-symbols-outlined) {
+  transform: translateX(3px);
+}
+
+.userList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.userRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto 170px;
+  align-items: center;
+  gap: 20px;
+  padding: 15px 24px;
+  border-bottom: 1px solid var(--border-containers);
+}
+
+.userRow:last-child {
+  border-bottom: none;
+}
+
+.userIdentity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--border-containers);
+  background-color: var(--bg-offWhite);
+  flex-shrink: 0;
+}
+
+.userNames {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.displayName {
+  color: var(--text-primary);
+  font-size: 15px;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.username {
+  color: var(--text-secondary);
+  font-size: 13px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.verifiedBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  border: 1px solid var(--border-containers);
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.verifiedBadge :global(.material-symbols-outlined) {
+  font-size: 15px;
+}
+
+.verified {
+  color: var(--text-primary);
+}
+
+.unverified {
+  color: var(--text-secondary);
+  background-color: var(--bg-offWhite);
+}
+
+.joinedDate {
+  color: var(--text-secondary);
+  font-size: 13px;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.emptyState,
+.stateBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 56px 24px;
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+.emptyState > span,
+.stateBox > span {
+  font-size: 42px;
+  color: var(--text-secondary);
+}
+
+.emptyState h3,
+.stateBox h2 {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: 20px;
+}
+
+.emptyState p,
+.stateBox p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.stateBox {
+  min-height: 300px;
+  border: 1px solid var(--border-containers);
+  border-radius: 12px;
+  background-color: var(--bg-offWhite);
+}
+
+.retryButton {
+  margin-top: 4px;
+}
+
+@media (max-width: 900px) {
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .statCard {
+    min-height: 0;
+  }
+
+  .userRow {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .joinedDate {
+    grid-column: 1 / -1;
+    text-align: left;
+    margin-top: -8px;
+  }
+}
+
+@media (max-width: 600px) {
+  .pageHeader {
+    align-items: flex-start;
+  }
+
+  .pageHeader h1 {
+    font-size: 32px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+  }
+
+  .panelHeader {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 18px;
+  }
+
+  .userRow {
+    padding: 14px 18px;
+    gap: 10px 14px;
+  }
+
+  .statValue {
+    font-size: 40px;
+  }
+}

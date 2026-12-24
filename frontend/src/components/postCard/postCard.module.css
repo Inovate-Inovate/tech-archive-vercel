@@ -1,0 +1,141 @@
+:root {
+    /*Post card colors*/
+  --postCard-container: #f5f5f5;
+  --postCard-children: #e3e3e3;
+  --postCard-hover: #ededed;
+}
+
+@media (prefers-color-scheme: dark) {
+    /* Current dark palette (Midnight) */
+    :root {
+        --postCard-container: #23262b;
+        --postCard-children: #282c32;
+        --postCard-hover: #000000;
+    };
+}
+
+.container {
+    background-color: var(--bg-white);
+    height: auto;
+    max-width: 768px;
+    width: 100%;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    
+}
+
+.container:hover{
+    background-color: var(--postCard-hover);
+}
+
+.thumbnail {
+    width: 100%;
+    max-width: 600px;
+    min-width: 10px;
+    aspect-ratio: 4/3;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.postDetailsContainer {
+    width: 100%;
+    padding: 15px 10px 10px 10px;
+    display: flex;
+    flex-direction: row;
+    word-wrap: break-word;
+    position: relative;
+}
+
+.profilePic{
+    border-radius: 100%;
+    max-width: 45px;
+    width: 100%;
+    aspect-ratio: 1/1;
+    position: absolute;
+    left: 20px;
+}
+
+.postDetails{
+    margin-left: 80px;
+
+}
+
+.postTitle {
+    font-size: var(--text-body2);
+    border-radius: 50px;
+    width: 100%;
+    max-width: 320px;
+    text-align: left;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.authorAndTime {
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    margin-top: 3px;
+}
+
+.author {
+    color: var(--text-secondary);
+    font-size: var(--text-body3);
+    font-weight: 400;
+}
+
+.uploadTime {
+    color: var(--text-secondary);
+    font-size: var(--text-body5);
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    background-color: var(--postCard-children);
+    width: fit-content;
+    border-radius: 50px;
+    padding: 0 4px;
+    margin-left: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.tagsAndSave {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 3px; 
+    padding-right: 44px;
+}
+
+.bookmarkIcon {
+    position: absolute;
+    right: 14px;
+    bottom: 10px;
+    width: 36px;
+    height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+    z-index: 1;
+}
+
+.tag {
+    background-color: var(--postCard-children);
+    padding: 2px;
+    border-radius: 4px;
+}
+
+.tagContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}

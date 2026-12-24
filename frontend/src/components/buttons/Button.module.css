@@ -1,0 +1,99 @@
+.btn {
+    font-family: var(--font-primary);
+    border-radius: 8px;
+    border: 1px solid rgb(55, 55, 55);
+    padding: 12px 24px;
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    font-weight: 500;
+}
+
+.btn:hover{
+    color: var(--hover-on-white-text);
+    box-shadow: var(--shadow-box-bottom);
+}
+
+.primaryBlack{
+    font-size: var(--text-button-primary);
+    color: var(--button-black-text);
+    background-color: var(--button-black-bg);
+    padding: 20px 150px;
+}
+
+.primaryWhite{
+    font-size: var(--text-button-primary);
+    color: var(--text-primary);
+    background-color: var(--bg);
+    padding: 20px 150px;
+}
+
+.primaryBlackLessPadding{
+    font-size: var(--text-button-primary);
+    color: var(--text-white);
+    background-color: black;
+    padding: 10px 30px;
+}
+
+.primaryWhiteLessPadding{
+    font-size: var(--text-button-primary);
+    color: var(--text-primary);
+    background-color: var(--bg);
+    padding: 10px 30px;
+}
+.secondaryBlack{
+    padding: 6px 14px;
+    font-size: var(--text-body1);
+    color: var(--button-black-text);
+    background-color: var(--button-black-bg);
+    border-radius: 4px;
+}
+
+.secondaryWhite{
+    padding: 6px 14px;
+    font-size: var(--text-body1);
+    color: var(--button-white-text);
+    background-color: var(--button-white-bg);
+    border-radius: 4px;
+}
+
+.tertiaryBlack{
+    padding: 10px 24px;
+    font-size: var(--text-body3);
+    color: var(--button-black-text);
+    background-color: var(--button-black-bg);
+    border-radius: 8px;
+}
+
+.tertiaryWhite{
+    padding: 10px 24px;
+    font-size: var(--text-body3);
+    color: var(--button-white-text);
+    background-color: var(--button-white-bg);
+    border-radius: 8px;
+}
+
+.primaryWhite:hover, .primaryWhiteLessPadding:hover, .secondaryWhite:hover, .tertiaryWhite:hover{
+    color: var(--hover-on-black-text);
+}
+
+.active {
+    cursor: pointer;
+}
+
+.disabled {
+    cursor: not-allowed ;
+    color: var(--hover-on-white-text);
+    /* color: #969696; */
+}
+
+/*make it smaller for small devices*/
+@media (max-width: 480px) {
+    .secondaryBlack, .secondaryWhite{
+        font-size: var(--text-body2);
+        padding: 4px 8px;
+    }
+} 

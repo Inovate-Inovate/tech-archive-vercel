@@ -1,0 +1,83 @@
+.container{
+    background-color: var(--bg-white);
+    width: 250px;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    overflow-y: auto;
+    z-index: 9999;
+    padding-top: 15px;
+}  
+
+.header {
+    display: flex;
+    flex-direction: row;
+    column-gap: 20px;
+    margin-left: 12px
+}
+
+.title{
+    transform: translateY(10%);
+}
+
+.logo {
+    height: 28px;
+    width: 28px;
+    flex-shrink: 0;
+    align-self: center;
+    display: block;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.brand .title {
+    transform: none;
+    line-height: 1;
+}
+
+.optionContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    row-gap: 30px;
+    border-right: 1px solid var(--bg-gray1);
+    padding: 300px auto auto 20px;
+    margin-top: 30px;
+}
+
+.option {
+    width: 200px;
+    display: flex;
+    flex-direction: row;
+    column-gap: 20px;
+    align-items: flex-start;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: var(--text-body3);
+    margin-left: 10px;
+}
+
+.option > span {
+    transform: translateY(-10%);
+}
+
+.selected {
+    background-color: var(--hover-icon);
+}
+
+.option:hover, .close:hover {
+    cursor: pointer;
+    background-color: var(--hover-icon);
+}
+
+.close{
+    transform: translateY(-10%);
+    border-radius: 50px;
+    padding: 2px;
+}

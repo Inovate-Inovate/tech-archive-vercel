@@ -1,0 +1,33 @@
+.tagContainer{
+    width:fit-content;
+    position: relative;
+    background-color: var(--bg-offWhite);
+    border: 1px solid var(--border-containers);
+    border-radius: 4px;
+    padding: 2px 14px;
+    font-family: "Inter";
+    font-size: var(--text-body2);
+    font-weight: 400;
+}
+
+.tag{
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.tagRemoveable {
+    padding-right: 30px;
+}
+
+.tagContainer span {
+    position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+.tagContainer span:hover{
+    background-color: var(--hover-icon);
+    border-radius: 50%;
+}

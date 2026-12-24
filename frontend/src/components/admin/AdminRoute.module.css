@@ -1,0 +1,99 @@
+.centerPage {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 24px;
+  box-sizing: border-box;
+  background-color: var(--bg-offWhite);
+  color: var(--text-secondary);
+  font-size: var(--text-body5);
+}
+
+.messageCard {
+  width: min(100%, 480px);
+  padding: 40px 32px;
+  box-sizing: border-box;
+  background-color: var(--bg-white);
+  border: 1px solid var(--border-containers);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+}
+
+.messageCard > span {
+  font-size: 48px;
+  color: var(--text-primary);
+}
+
+.messageCard h1 {
+  margin: 0;
+  font-size: 32px;
+  letter-spacing: -0.8px;
+}
+
+.messageCard p {
+  color: var(--text-secondary);
+  font-size: var(--text-body5);
+  line-height: 1.6;
+  max-width: 380px;
+}
+
+.messageActions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.backButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 18px;
+  border-radius: 6px;
+  border: 1px solid var(--button-black-bg);
+  background-color: var(--button-black-bg);
+  color: var(--button-black-text);
+  font-family: var(--font-primary);
+  font-size: var(--text-body5);
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.backButton :global(.material-symbols-outlined),
+.backButton > span {
+  font-size: 20px;
+}
+
+.backButton:hover {
+  opacity: 0.85;
+}
+
+.secondaryLink {
+  color: var(--text-secondary);
+  font-size: var(--text-body5);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.secondaryLink:hover {
+  color: var(--text-primary);
+}
+
+@media (max-width: 480px) {
+  .messageCard {
+    padding: 32px 20px;
+  }
+
+  .messageCard h1 {
+    font-size: 26px;
+  }
+}

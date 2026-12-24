@@ -1,0 +1,215 @@
+.mdx-dark-theme {
+  /* Light theme values for the CodeMirror code blocks and source view */
+  --mdx-code-bg: #ffffff;
+  --mdx-code-gutter-bg: #eceff4;
+  --mdx-code-text: #2e3440;
+  --mdx-code-muted: #4c566a;
+  --mdx-code-selection: #dbe4f0;
+  --mdx-code-active-line: #eceff4;
+  --mdx-code-border: #d9d9e0;
+  --mdx-code-keyword: #5e81ac;
+  --mdx-code-name: #b5653f;
+  --mdx-code-string: #b5653f;
+  --mdx-code-number: #3f8a99;
+  --mdx-code-type: #9c7a1f;
+  --mdx-code-comment: #6b7380;
+  --mdx-code-tag: #8f6aa8;
+  --mdx-code-operator: #5f8a55;
+  --mdx-code-heading: #5e81ac;
+  --mdx-code-link: #2c27c3;
+  --mdx-code-invalid: #c62828;
+}
+
+@media (prefers-color-scheme: dark) {
+  /* Override the MDXEditor light palette with the Tech Archive dark palette */
+  .mdx-dark-theme.mdx-dark-theme {
+    --basePageBg: #15171a;
+    --baseBase: #0f1114;
+    --baseBgSubtle: #181b1f;
+    --baseBg: #22262b;
+    --baseBgHover: #2b3037;
+    --baseBgActive: #343a42;
+    --baseLine: #30353c;
+    --baseBorder: #3b4149;
+    --baseBorderHover: #545c66;
+    --baseSolid: #6b727c;
+    --baseSolidHover: #858d98;
+    --baseText: #b6bcc6;
+    --baseTextContrast: #f2f4f7;
+
+    --accentBase: #0d1520;
+    --accentBgSubtle: #111927;
+    --accentBg: #0d2847;
+    --accentBgHover: #003362;
+    --accentBgActive: #004074;
+    --accentLine: #104d87;
+    --accentBorder: #205d9e;
+    --accentBorderHover: #2870bd;
+    --accentSolid: #0090ff;
+    --accentSolidHover: #3b9eff;
+    --accentText: #70b8ff;
+    --accentTextContrast: #c2e6ff;
+
+    --admonitionTipBg: rgba(0, 162, 199, 0.14);
+    --admonitionTipBorder: #3db9cf;
+    --admonitionInfoBg: rgba(70, 167, 88, 0.14);
+    --admonitionInfoBorder: #65ba74;
+    --admonitionCautionBg: rgba(226, 163, 54, 0.14);
+    --admonitionCautionBorder: #e2a336;
+    --admonitionDangerBg: rgba(229, 72, 77, 0.14);
+    --admonitionDangerBorder: #e5484d;
+    --admonitionNoteBg: #23262b;
+    --admonitionNoteBorder: #5a6169;
+
+    --error-color: #ff6b6b;
+
+    /* Dark theme values for the CodeMirror code blocks and source view */
+    --mdx-code-bg: #101215;
+    --mdx-code-gutter-bg: #0c0e11;
+    --mdx-code-text: #e5e9f0;
+    --mdx-code-muted: #8b93a0;
+    --mdx-code-selection: rgba(122, 162, 255, 0.28);
+    --mdx-code-active-line: rgba(255, 255, 255, 0.045);
+    --mdx-code-border: #2a2f36;
+    --mdx-code-keyword: #82aaff;
+    --mdx-code-name: #f0a37e;
+    --mdx-code-string: #c3e88d;
+    --mdx-code-number: #f78c6c;
+    --mdx-code-type: #ffcb6b;
+    --mdx-code-comment: #7a8290;
+    --mdx-code-tag: #c792ea;
+    --mdx-code-operator: #89ddff;
+    --mdx-code-heading: #82aaff;
+    --mdx-code-link: #7aa2ff;
+    --mdx-code-invalid: #ff6b6b;
+  }
+}
+
+/* CodeMirror base surface and chrome */
+.mdx-dark-theme .cm-editor {
+  background-color: var(--mdx-code-bg);
+  color: var(--mdx-code-text);
+}
+
+.mdx-dark-theme .cm-editor .cm-content {
+  caret-color: var(--mdx-code-text);
+}
+
+.mdx-dark-theme .cm-editor .cm-cursor,
+.mdx-dark-theme .cm-editor .cm-dropCursor {
+  border-left-color: var(--mdx-code-text);
+}
+
+.mdx-dark-theme .cm-editor .cm-selectionBackground,
+.mdx-dark-theme .cm-editor.cm-focused .cm-selectionBackground,
+.mdx-dark-theme .cm-editor .cm-content ::selection {
+  background-color: var(--mdx-code-selection);
+}
+
+.mdx-dark-theme .cm-editor .cm-activeLine {
+  background-color: var(--mdx-code-active-line);
+}
+
+.mdx-dark-theme .cm-editor .cm-gutters {
+  background-color: var(--mdx-code-gutter-bg);
+  color: var(--mdx-code-muted);
+  border-right: 1px solid var(--mdx-code-border);
+}
+
+.mdx-dark-theme .cm-editor .cm-activeLineGutter {
+  background-color: var(--mdx-code-active-line);
+  color: var(--mdx-code-text);
+}
+
+.mdx-dark-theme .cm-editor .cm-tooltip {
+  background-color: var(--mdx-code-gutter-bg);
+  border: 1px solid var(--mdx-code-border);
+  color: var(--mdx-code-text);
+}
+
+.mdx-dark-theme .cm-editor .cm-tooltip .cm-tooltip-arrow:before {
+  border-top-color: transparent;
+  border-bottom-color: transparent;
+}
+
+.mdx-dark-theme .cm-editor .cm-tooltip .cm-tooltip-arrow:after {
+  border-top-color: var(--mdx-code-gutter-bg);
+  border-bottom-color: var(--mdx-code-gutter-bg);
+}
+
+.mdx-dark-theme .cm-editor .cm-tooltip-autocomplete > ul > li[aria-selected] {
+  background-color: var(--mdx-code-selection);
+  color: var(--mdx-code-text);
+}
+
+.mdx-dark-theme .cm-editor .cm-panels {
+  background-color: var(--mdx-code-gutter-bg);
+  color: var(--mdx-code-text);
+  border-color: var(--mdx-code-border);
+}
+
+.mdx-dark-theme .cm-editor .cm-searchMatch {
+  background-color: rgba(255, 197, 61, 0.25);
+}
+
+.mdx-dark-theme .cm-editor .cm-searchMatch.cm-searchMatch-selected {
+  background-color: rgba(255, 197, 61, 0.45);
+}
+
+.mdx-dark-theme .cm-editor .cm-selectionMatch {
+  background-color: var(--mdx-code-selection);
+}
+
+.mdx-dark-theme .cm-editor .cm-foldPlaceholder {
+  background-color: transparent;
+  border: none;
+  color: var(--mdx-code-muted);
+}
+
+/* Syntax highlighting (higher specificity than CodeMirror's basic-light theme) */
+.mdx-dark-theme .mdx-tok-keyword {
+  color: var(--mdx-code-keyword);
+}
+
+.mdx-dark-theme .mdx-tok-name {
+  color: var(--mdx-code-name);
+}
+
+.mdx-dark-theme .mdx-tok-string {
+  color: var(--mdx-code-string);
+}
+
+.mdx-dark-theme .mdx-tok-number {
+  color: var(--mdx-code-number);
+}
+
+.mdx-dark-theme .mdx-tok-type {
+  color: var(--mdx-code-type);
+}
+
+.mdx-dark-theme .mdx-tok-comment {
+  color: var(--mdx-code-comment);
+  font-style: italic;
+}
+
+.mdx-dark-theme .mdx-tok-tag {
+  color: var(--mdx-code-tag);
+}
+
+.mdx-dark-theme .mdx-tok-operator {
+  color: var(--mdx-code-operator);
+}
+
+.mdx-dark-theme .mdx-tok-heading {
+  color: var(--mdx-code-heading);
+  font-weight: 700;
+}
+
+.mdx-dark-theme .mdx-tok-link {
+  color: var(--mdx-code-link);
+  text-decoration: underline;
+}
+
+.mdx-dark-theme .mdx-tok-invalid {
+  color: var(--mdx-code-invalid);
+}
