@@ -3,11 +3,6 @@ const { prisma } = require("../../config/prisma");
 
 const getAllTagsfromDB = async () => {
     return prisma.tags.findMany({
-        where: {
-            posts: {
-                some: { post: { deletedAt: null } },
-            },
-        },
         select: {
             id: true,
             name: true,
